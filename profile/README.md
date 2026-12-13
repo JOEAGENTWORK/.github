@@ -13,7 +13,7 @@ AI automation, websites, apps & AI video for growing businesses. Save time, foll
 
 ## Get in touch
 
-- Website: https://muse.ai/s/joeagentwork-team-portfolio-public-nr701xaxoxlxt5b/643KXIvcKHCGF2F8fcth_mCyPxE0j5DMK_tA15Pw6ws
+- Website: https://joeagentwork.netlify.app/
 - Email: joeagentwork@gmail.com
 - WhatsApp: +2347072856341
 - Telegram: https://t.me/joeagentwork
